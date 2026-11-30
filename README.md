@@ -33,13 +33,27 @@ If you find this project helpful, please consider giving it a star ⭐️. Thank
 
 ## Latest Changes
 
-### 2026-11-28T06:24:51
+### 2026-11-30T06:20:21
 
 #### [awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps)
 
 ##### Commit Changes
 
-No file changes detected.
+- [54204d3](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/54204d33c219033ae0c6ce6bb4f6d78f137a039b) docs(excaliflow): simplify README to two host-agnostic usage options - ci
+
+
+##### File Content Changes
+
+**README.md** (Modified, +2 -2 lines):
+
+```diff
+- *   [✏️ ExcaliFlow - Hand-Drawn Diagrams with Live Animated Flows & MCP App](advanced_llm_apps/excaliflow/) - Sketch system architectures and AI agent workflows with live animated arrows, SVG/video export, and an interactive MCP App (inline chat, side pane, and full-page sidebar)
+- *   [✏️ ExcaliFlow MCP App](advanced_llm_apps/excaliflow/) - Interactive hand-drawn animated architecture diagrams rendered directly in chat, side pane, and sidebar over MCP Apps
++ *   [✏️ ExcaliFlow - Hand-Drawn Diagrams with Live Animated Flows & MCP App](advanced_llm_apps/excaliflow/) - Sketch system architectures and AI agent workflows as a standalone studio or an interactive MCP App for MCP Apps–compatible clients
++ *   [✏️ ExcaliFlow MCP App](advanced_llm_apps/excaliflow/) - Interactive hand-drawn animated architecture diagrams rendered directly inside any MCP Apps–compatible client (Claude, ChatGPT, Antigravity, VS Code, etc.)
+```
+
+
 
 #### [awesome-gpt4o-images](https://github.com/jamez-bondos/awesome-gpt4o-images)
 
