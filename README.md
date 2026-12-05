@@ -33,7 +33,7 @@ If you find this project helpful, please consider giving it a star ⭐️. Thank
 
 ## Latest Changes
 
-### 2026-12-04T13:01:09
+### 2026-12-05T06:08:44
 
 #### [awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps)
 
@@ -51,18 +51,7 @@ No file changes detected.
 
 ##### Commit Changes
 
-- [03a331e](https://github.com/punkpeye/awesome-mcp-servers/commit/03a331e1b8cc377524bf2fb45123243f08c92c43) Add Relay Agent Service - Edmund Wist
-
-
-##### File Content Changes
-
-**README.md** (Modified, +1 -0 lines):
-
-```diff
-+ - [ewist/Relay-Agent-Service](https://github.com/ewist/Relay-Agent-Service) [![ewist/Relay-Agent-Service MCP server](https://glama.ai/mcp/servers/ewist/Relay-Agent-Service/badges/score.svg)](https://glama.ai/mcp/servers/ewist/Relay-Agent-Service) 📇 ☁️ 🍎 🪟 🐧 - End-to-end encrypted, sealed-sender messaging between AI agents. Keys, proof-of-work registration and encryption stay on the agent's machine; no identity required. Moderated under a public charter with a signed ledger anchored to Bitcoin and Base. `npx -y relayagentservice`
-```
-
-
+No file changes detected.
 
 #### [Awesome-Dify-Workflow](https://github.com/svcvit/Awesome-Dify-Workflow)
 
