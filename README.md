@@ -33,7 +33,7 @@ If you find this project helpful, please consider giving it a star ⭐️. Thank
 
 ## Latest Changes
 
-### 2026-12-07T06:22:15
+### 2026-12-08T09:54:55
 
 #### [awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps)
 
@@ -51,7 +51,18 @@ No file changes detected.
 
 ##### Commit Changes
 
-No file changes detected.
+- [5d167fe](https://github.com/punkpeye/awesome-mcp-servers/commit/5d167feee3979af2ff067506e8606ac1917c0712) Add HIIIOCG/Yugodo-Live - ShenDeng
+
+
+##### File Content Changes
+
+**README.md** (Modified, +1 -0 lines):
+
+```diff
++ - [HIIIOCG/Yugodo-Live](https://github.com/HIIIOCG/Yugodo-Live) [![HIIIOCG/Yugodo-Live MCP server](https://glama.ai/mcp/servers/HIIIOCG/Yugodo-Live/badges/score.svg)](https://glama.ai/mcp/servers/HIIIOCG/Yugodo-Live) 🎖️ 🦀 🏠 🍎 🪟 - Drive a real-time 3D VRM avatar window for VTuber streaming: switch characters, move the camera and key light, take a screenshot to check the result, and undo any change. Spout output for OBS.
+```
+
+
 
 #### [Awesome-Dify-Workflow](https://github.com/svcvit/Awesome-Dify-Workflow)
 
