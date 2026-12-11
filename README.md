@@ -33,7 +33,7 @@ If you find this project helpful, please consider giving it a star ⭐️. Thank
 
 ## Latest Changes
 
-### 2026-12-10T13:06:33
+### 2026-12-11T13:47:07
 
 #### [awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps)
 
@@ -51,18 +51,7 @@ No file changes detected.
 
 ##### Commit Changes
 
-- [1379df8](https://github.com/punkpeye/awesome-mcp-servers/commit/1379df8e73ef1bd94933f312819938cb80890d54) Add pandaGaume/mcp-broker MCP server - Guillaume Pelletier
-
-
-##### File Content Changes
-
-**README.md** (Modified, +1 -0 lines):
-
-```diff
-+ - [pandaGaume/mcp-broker](https://github.com/pandaGaume/mcp-broker) [![pandaGaume/mcp-broker MCP server](https://glama.ai/mcp/servers/pandaGaume/mcp-broker/badges/score.svg)](https://glama.ai/mcp/servers/pandaGaume/mcp-broker) 📇 🏠 - One MCP endpoint for many MCP servers: providers publish into named slots, with identity, authorization, and audit in one place.
-```
-
-
+No file changes detected.
 
 #### [Awesome-Dify-Workflow](https://github.com/svcvit/Awesome-Dify-Workflow)
 
