@@ -33,13 +33,24 @@ If you find this project helpful, please consider giving it a star ⭐️. Thank
 
 ## Latest Changes
 
-### 2026-12-11T13:47:07
+### 2026-12-12T13:45:16
 
 #### [awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps)
 
 ##### Commit Changes
 
-No file changes detected.
+- [5c9b438](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/5c9b438326542bebabdfbd8ed7531af83a052eb3) Merge pull request #1270 from ruijiezh67/add-notary-skill - Shubham Saboo
+
+
+##### File Content Changes
+
+**README.md** (Modified, +1 -0 lines):
+
+```diff
++ *   [🧾 Notary](agent_skills/notary/) - Makes your agent show a checkable receipt for every number it reports, so a stale or invented figure never reaches your summary
+```
+
+
 
 #### [awesome-gpt4o-images](https://github.com/jamez-bondos/awesome-gpt4o-images)
 
@@ -51,7 +62,18 @@ No file changes detected.
 
 ##### Commit Changes
 
-No file changes detected.
+- [85aa8f4](https://github.com/punkpeye/awesome-mcp-servers/commit/85aa8f4b0b86892187998ea705d202d3a5506534) Add doc2schema to the awesome MCP servers list - Veritas Inc
+
+
+##### File Content Changes
+
+**README.md** (Modified, +1 -0 lines):
+
+```diff
++ - [shadow1x88/doc2schema](https://github.com/shadow1x88/doc2schema) [![shadow1x88/doc2schema MCP server](https://glama.ai/mcp/servers/shadow1x88/doc2schema/badges/score.svg)](https://glama.ai/mcp/servers/shadow1x88/doc2schema) 🐍 🏠 🍎 🪟 🐧 - Extract schema-valid JSON from messy documents with per-field confidence and source citations; absent fields return null instead of being invented.
+```
+
+
 
 #### [Awesome-Dify-Workflow](https://github.com/svcvit/Awesome-Dify-Workflow)
 
