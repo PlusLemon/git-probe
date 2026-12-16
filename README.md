@@ -33,7 +33,7 @@ If you find this project helpful, please consider giving it a star ⭐️. Thank
 
 ## Latest Changes
 
-### 2026-12-15T18:26:15
+### 2026-12-16T11:02:56
 
 #### [awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps)
 
@@ -51,7 +51,21 @@ No file changes detected.
 
 ##### Commit Changes
 
-No file changes detected.
+- [6438e2c](https://github.com/punkpeye/awesome-mcp-servers/commit/6438e2c22786c171bbfe2943d6911d0c2bd70549) Merge pull request #23257 from sbanthia92/patch-1 - Frank Fiegel
+- [0e7b51c](https://github.com/punkpeye/awesome-mcp-servers/commit/0e7b51c0304e7bc829b79f3895968822246f90a0) Add poolpro-mcp - andronaft
+- [5b8ae19](https://github.com/punkpeye/awesome-mcp-servers/commit/5b8ae195a657ec6566d68eb961bc1b84c1a9565d) Add Second Read - sbanthia92
+
+
+##### File Content Changes
+
+**README.md** (Modified, +3 -0 lines):
+
+```diff
++ - [sbanthia92/second-read](https://github.com/sbanthia92/second-read) [![sbanthia92/second-read MCP server](https://glama.ai/mcp/servers/sbanthia92/second-read/badges/score.svg)](https://glama.ai/mcp/servers/sbanthia92/second-read) 🐍 🏠 🍎 🪟 🐧 - Reviews a draft like a careful editor: fact-checks each claim against the web with cited sources, builds the strongest counter-case, copy edits and flags unoriginal lines. Runs locally on your own Anthropic key.
++ - [andronaft/poolpro-mcp](https://github.com/andronaft/poolpro-mcp) [![andronaft/poolpro-mcp MCP server](https://glama.ai/mcp/servers/andronaft/poolpro-mcp/badges/score.svg)](https://glama.ai/mcp/servers/andronaft/poolpro-mcp) 🐍 🏠 🍎 🪟 🐧 - Pool chemistry from a water test: doses of chlorine, acid, soda ash, baking soda, calcium, stabilizer and salt for the strength on your label, free chlorine targets by CYA, CSI and LSI water balance, and pool volume from its shape.
+```
+
+
 
 #### [Awesome-Dify-Workflow](https://github.com/svcvit/Awesome-Dify-Workflow)
 
