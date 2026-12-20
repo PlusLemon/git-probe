@@ -33,28 +33,13 @@ If you find this project helpful, please consider giving it a star ⭐️. Thank
 
 ## Latest Changes
 
-### 2026-12-19T03:56:54
+### 2026-12-20T03:45:05
 
 #### [awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps)
 
 ##### Commit Changes
 
-- [04fb2d6](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/04fb2d6d4c81b83df8f04c53057584f7ad4aaca3) Merge pull request #1444 from moamen-ui/add-arabic-text-doctor-skill - Shubham Saboo
-- [b1e314e](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/b1e314eddbfb29b733915ee507104537494f3544) Merge pull request #1554 from ruijiezh67/add-shift-brief - Shubham Saboo
-- [926a7f4](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/926a7f4bbc42cb9bbdbe1d9b11ed1eae8feb7aa8) Merge pull request #1570 from ryanvii/feat/financial-claim-verifier - Shubham Saboo
-
-
-##### File Content Changes
-
-**README.md** (Modified, +3 -0 lines):
-
-```diff
-+ *   [🔤 Arabic Text Doctor](agent_skills/arabic-text-doctor/) - Checks Arabic text for hidden encoding, punctuation, and digit problems (PDF presentation forms, Persian lookalike letters, tatweel, bidi controls) and applies only safe mechanical fixes
-+ *   [📨 Shift Brief](agent_skills/shift-brief/) - Hands a sub-task to a labmate as a bundle their agent can start from alone, checked for missing files and leaked secrets before you send it
-+ *   [🧾 Financial Claim Verifier](rag_tutorials/financial_claim_verifier/) - Catch wrong-year citations and unsupported inputs by recomputing LLM answers from PDF cells
-```
-
-
+No file changes detected.
 
 #### [awesome-gpt4o-images](https://github.com/jamez-bondos/awesome-gpt4o-images)
 
