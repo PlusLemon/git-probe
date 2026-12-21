@@ -33,13 +33,27 @@ If you find this project helpful, please consider giving it a star ⭐️. Thank
 
 ## Latest Changes
 
-### 2026-12-20T03:45:05
+### 2026-12-21T04:04:02
 
 #### [awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps)
 
 ##### Commit Changes
 
-No file changes detected.
+- [55bc072](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/55bc072e37f44dd1d7e4504a403a9c39b3133cbf) Merge pull request #1549 from MuhammadUsman-Khan/fix/gemini-2-0-retirement-sweep - Shubham Saboo
+- [dc7820d](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/dc7820da32da6a9732c906597dd77435a037ea9e) chore: update Gemini defaults to gemini-helium and gemini-4-neon - ci
+
+
+##### File Content Changes
+
+**README.md** (Modified, +2 -2 lines):
+
+```diff
+- *   [🤔 Gemini Agentic RAG](rag_tutorials/gemini_agentic_rag/) - Query rewriting and web fallback with Gemini Flash Thinking
+- *   [🤔 Gemini Agentic RAG](rag_tutorials/gemini_agentic_rag/) - Query rewriting and web fallback with Gemini 3.6 Flash
++ *   [🤔 Gemini Agentic RAG](rag_tutorials/gemini_agentic_rag/) - Query rewriting and web fallback with Gemini Helium
+```
+
+
 
 #### [awesome-gpt4o-images](https://github.com/jamez-bondos/awesome-gpt4o-images)
 
